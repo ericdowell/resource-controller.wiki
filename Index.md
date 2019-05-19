@@ -6,5 +6,4 @@ This package assumes that routes are not prefixed and that templates are located
 - resources/views/{$model_singular}/show.blade.php
 
 ## Examples
-- [Model Resource Example](https://github.com/ericdowell/resource-controller/wiki/Model-Resource-Example)
-- [Model Morph Example](https://github.com/ericdowell/resource-controller/wiki/Model-Morph-Example)
+// Coming Soon
